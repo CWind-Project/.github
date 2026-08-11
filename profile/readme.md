@@ -26,7 +26,7 @@
 - 在精化类型做出一些尝试
 - 对编译期工作的进一步探索
 
-> 语言核心仓库目前位于 [CWind-Lang](https://github.com/StarWindv/CWind-Lang)
+> 语言原型仓库目前位于 [CWind-Lang](https://github.com/StarWindv/CWind-Lang)
 
 ---
 
