@@ -36,6 +36,7 @@
 |------|--------------------------------------------|------|
 | **[CWind-Highlight](https://github.com/CWind-Project/CWind-Highlight)** | CWind 的 VS Code 语法高亮扩展              | JavaScript |
 | **[CWind-STL](https://github.com/CWind-Project/CWind-STL)** | 高性能纯 C 头文件库 (header-only)          | C |
+| **[CWind-Regex](https://github.com/CWind-Project/CWind-Regex)** | 高性能纯 C 头正则库 (header-only)          | C |
 | **[Breeze](https://github.com/CWind-Project/Breeze)** | CWind-Lang 的简单的包管理器                | Python |
 | **[ariadne-py](https://github.com/CWind-Project/ariadne-py)** | Rust Ariadne 的 Python 重写 (错误报告相关) | Python |
 
