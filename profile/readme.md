@@ -44,9 +44,11 @@
 
 ## 快速体验
 
-### VS Code 语法高亮
+### 语法高亮
 
 安装 [CWind-Highlight](https://github.com/CWind-Project/CWind-Highlight) 后, 打开 `.wind` 或 `.wd` 文件即可获得基础语法高亮. 
+
+或者您也可以尝试我们的[`实验性 LSP `](https://github.com/cwind-project/cwind-lsp)以获得更全面的支持
 
 ### CWind-STL (C 头文件库) 
 
@@ -84,6 +86,6 @@ int main(void) {
 
 <div align="center">
 
-**CWind** · 待风来
+**CWind** · Seeing the wind coming
 
 </div>
